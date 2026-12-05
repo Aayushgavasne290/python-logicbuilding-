@@ -93,9 +93,7 @@ pq.enqueue(node(102, "YASH", 4))
 pq.enqueue(node(103, "PRIYA", 1))
 pq.enqueue(node(104, "PRANAV", 5))
 pq.enqueue(node(105, "SANKET", 3))
-
 pq.display_all()
-
 pq.display_next()
 pq.dequeue()
 pq.display_all()
