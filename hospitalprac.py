@@ -89,9 +89,9 @@ class PriorityQueue:
 pq = PriorityQueue()
 
 pq.enqueue(node(101, "ATHARV", 2))
-pq.enqueue(node(102, "YASH", 3))
+pq.enqueue(node(102, "YASH", 4))
 pq.enqueue(node(103, "PRIYA", 1))
-pq.enqueue(node(104, "PRANAV", 2))
+pq.enqueue(node(104, "PRANAV", 5))
 pq.enqueue(node(105, "SANKET", 3))
 
 pq.display_all()
