@@ -11,3 +11,4 @@ print("Standard Deviation:", np.std(marks))
 print("Sum:", np.sum(marks))
 print("Mean (axis=0):", marks.mean(axis=0))
 print
+
